@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1210c47e-754d-4be7-949d-9ab188791dd2" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/backend/src/test/java/io/github/volcano56v/retailadminpanel/RetailAdminPanelApplicationTest.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="16" />
+    <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "HernandezVicente"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/volcano56v/retail-admin-panel",
+    "accountId": "806812d8-0ba9-412d-9fb3-c579a6a7206c"
+  }
+}]]></component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.3478747651388467" />
+      <entry key="MS500" value="2.4642267731160947" />
+      <entry key="S2" value="5.661383458317911" />
+      <entry key="S5" value="10.436287053900212" />
+      <entry key="S10" value="15.317355326762902" />
+      <entry key="S30" value="22.420391159679408" />
+      <entry key="S60" value="27.2560175644794" />
+      <entry key="M2" value="32.513856473504056" />
+      <entry key="M5" value="38.90170434387756" />
+      <entry key="M10" value="42.78029947964199" />
+      <entry key="M15" value="44.50590991864856" />
+      <entry key="M30" value="46.54909945320307" />
+      <entry key="H1" value="47.71692578563055" />
+      <entry key="H2" value="48.34311972455675" />
+      <entry key="H4" value="48.66759965656686" />
+      <entry key="D1" value="48.94403899738184" />
+      <entry key="W1" value="48.991991688792254" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.3017809304252974" />
+      <entry key="MS500" value="2.445193106310451" />
+      <entry key="S2" value="5.64392813925483" />
+      <entry key="S5" value="10.421867506960114" />
+      <entry key="S10" value="15.30650183741986" />
+      <entry key="S30" value="22.415012803746727" />
+      <entry key="S60" value="27.252665471542084" />
+      <entry key="M2" value="32.511777548578095" />
+      <entry key="M5" value="38.900658935308364" />
+      <entry key="M10" value="42.77970498529667" />
+      <entry key="M15" value="44.50549099018183" />
+      <entry key="M30" value="46.54887610618114" />
+      <entry key="H1" value="47.71681002779846" />
+      <entry key="H2" value="48.34306073390404" />
+      <entry key="H4" value="48.66756987096745" />
+      <entry key="D1" value="48.94403399170176" />
+      <entry key="W1" value="48.99199097266622" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 4,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3O2fKoPiTpgERzKmM1uIXsndXfn" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "git-widget-placeholder": "develop",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.jshint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.jshint": "",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\hayat\IdeaProjects\retail-admin-panel\backend\src" />
+      <recent name="C:\Users\hayat\IdeaProjects\retail-admin-panel\backend" />
+      <recent name="C:\Users\hayat\IdeaProjects\retail-admin-panel\src" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="io.github.volcano56v.retailadminpanel" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.RetailAdminPanelApplication">
+    <configuration name="PruebaTddEjemplo1Application" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="pruebaTDD_ejemplo1" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="org.example.pruebatdd_ejemplo1.PruebaTddEjemplo1Application" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="RetailAdminPanelApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="retail-admin-panel" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="io.github.volcano56v.retailadminpanel.RetailAdminPanelApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-34e2839f716b-intellij.indexing.shared.core-IU-262.9437.185" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.9437.185" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="1210c47e-754d-4be7-949d-9ab188791dd2" name="Changes" comment="" />
+      <created>1798346524143</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1798346524143</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
