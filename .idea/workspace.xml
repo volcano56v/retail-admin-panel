@@ -5,7 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="1210c47e-754d-4be7-949d-9ab188791dd2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/backend/src/test/java/io/github/volcano56v/retailadminpanel/RetailAdminPanelApplicationTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/io/github/volcano56v/retailadminpanel/dto/ProductRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/io/github/volcano56v/retailadminpanel/dto/ProductResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/src/main/java/io/github/volcano56v/retailadminpanel/model/Product.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -13,31 +16,32 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
-    <option name="cachedIndexableFilesCount" value="16" />
+    <option name="cachedIndexableFilesCount" value="10" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
         <option value="JUnit5 Test Class" />
+        <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "HernandezVicente"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;HernandezVicente&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/volcano56v/retail-admin-panel",
-    "accountId": "806812d8-0ba9-412d-9fb3-c579a6a7206c"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/volcano56v/retail-admin-panel&quot;,
+    &quot;accountId&quot;: &quot;806812d8-0ba9-412d-9fb3-c579a6a7206c&quot;
   }
-}]]></component>
+}</component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
       <MavenGeneralSettings>
@@ -51,61 +55,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.3478747651388467" />
-      <entry key="MS500" value="2.4642267731160947" />
-      <entry key="S2" value="5.661383458317911" />
-      <entry key="S5" value="10.436287053900212" />
-      <entry key="S10" value="15.317355326762902" />
-      <entry key="S30" value="22.420391159679408" />
-      <entry key="S60" value="27.2560175644794" />
-      <entry key="M2" value="32.513856473504056" />
-      <entry key="M5" value="38.90170434387756" />
-      <entry key="M10" value="42.78029947964199" />
-      <entry key="M15" value="44.50590991864856" />
-      <entry key="M30" value="46.54909945320307" />
-      <entry key="H1" value="47.71692578563055" />
-      <entry key="H2" value="48.34311972455675" />
-      <entry key="H4" value="48.66759965656686" />
-      <entry key="D1" value="48.94403899738184" />
-      <entry key="W1" value="48.991991688792254" />
+      <entry key="MS100" value="1.2896813188275744" />
+      <entry key="MS500" value="2.832536866341912" />
+      <entry key="S2" value="5.676891215316526" />
+      <entry key="S5" value="8.075510312529152" />
+      <entry key="S10" value="10.42799147527755" />
+      <entry key="S30" value="18.520936785022936" />
+      <entry key="S60" value="35.06873352498811" />
+      <entry key="M2" value="68.13770908336402" />
+      <entry key="M5" value="134.51242393509773" />
+      <entry key="M10" value="196.1401655449123" />
+      <entry key="M15" value="232.87699084958254" />
+      <entry key="M30" value="286.7713874584107" />
+      <entry key="H1" value="323.63706162868823" />
+      <entry key="H2" value="345.4569107367981" />
+      <entry key="H4" value="357.3631426479339" />
+      <entry key="D1" value="367.8408414797358" />
+      <entry key="W1" value="369.6902195637917" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="0.0" />
-      <entry key="MS500" value="0.0" />
-      <entry key="S2" value="0.0" />
-      <entry key="S5" value="0.0" />
-      <entry key="S10" value="0.0" />
-      <entry key="S30" value="0.0" />
-      <entry key="S60" value="0.0" />
-      <entry key="M2" value="0.0" />
-      <entry key="M5" value="0.0" />
-      <entry key="M10" value="0.0" />
-      <entry key="M15" value="0.0" />
-      <entry key="M30" value="0.0" />
-      <entry key="H1" value="0.0" />
-      <entry key="H2" value="0.0" />
-      <entry key="H4" value="0.0" />
-      <entry key="D1" value="0.0" />
-      <entry key="W1" value="0.0" />
+      <entry key="MS100" value="7.347164349585105E-206" />
+      <entry key="MS500" value="9.444679680429169E-42" />
+      <entry key="S2" value="6.974051575091113E-11" />
+      <entry key="S5" value="1.249639397054758E-4" />
+      <entry key="S10" value="0.015668833058659487" />
+      <entry key="S30" value="0.3964218889697825" />
+      <entry key="S60" value="0.8901927922681687" />
+      <entry key="M2" value="1.334226579411742" />
+      <entry key="M5" value="1.700995813419359" />
+      <entry key="M10" value="1.8444442047746568" />
+      <entry key="M15" value="1.8949020661522376" />
+      <entry key="M30" value="1.9467413806237213" />
+      <entry key="H1" value="1.9731908712454491" />
+      <entry key="H2" value="1.9865501765404878" />
+      <entry key="H4" value="1.993263735234742" />
+      <entry key="D1" value="1.9988757091369713" />
+      <entry key="W1" value="1.9998393482814463" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.3017809304252974" />
-      <entry key="MS500" value="2.445193106310451" />
-      <entry key="S2" value="5.64392813925483" />
-      <entry key="S5" value="10.421867506960114" />
-      <entry key="S10" value="15.30650183741986" />
-      <entry key="S30" value="22.415012803746727" />
-      <entry key="S60" value="27.252665471542084" />
-      <entry key="M2" value="32.511777548578095" />
-      <entry key="M5" value="38.900658935308364" />
-      <entry key="M10" value="42.77970498529667" />
-      <entry key="M15" value="44.50549099018183" />
-      <entry key="M30" value="46.54887610618114" />
-      <entry key="H1" value="47.71681002779846" />
-      <entry key="H2" value="48.34306073390404" />
-      <entry key="H4" value="48.66756987096745" />
-      <entry key="D1" value="48.94403399170176" />
-      <entry key="W1" value="48.99199097266622" />
+      <entry key="MS100" value="1.2375428059908866" />
+      <entry key="MS500" value="2.80753140417014" />
+      <entry key="S2" value="5.659364586094574" />
+      <entry key="S5" value="8.064797934664519" />
+      <entry key="S10" value="10.435612846739035" />
+      <entry key="S30" value="18.90606397053595" />
+      <entry key="S60" value="35.94698814953676" />
+      <entry key="M2" value="69.46222349016568" />
+      <entry key="M5" value="136.20756051507186" />
+      <entry key="M10" value="197.98093269940097" />
+      <entry key="M15" value="234.7691556556003" />
+      <entry key="M30" value="288.7165503854597" />
+      <entry key="H1" value="325.60939077653006" />
+      <entry key="H2" value="347.4430084110648" />
+      <entry key="H4" value="359.3561741968629" />
+      <entry key="D1" value="369.8396776175803" />
+      <entry key="W1" value="371.69005323696143" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -117,29 +121,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
-    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
-    "git-widget-placeholder": "develop",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;develop&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;C:\\Program Files\\JetBrains\\IntelliJ IDEA 2026.2.1\\plugins\\javascript-plugin\\jsLanguageServicesImpl\\external&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\hayat\IdeaProjects\retail-admin-panel\backend\src" />
